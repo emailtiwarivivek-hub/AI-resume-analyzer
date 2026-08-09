@@ -1,0 +1,16 @@
+# Python
+server/venv/
+server/__pycache__/
+*.pyc
+
+# Environment variables
+.env
+server/.env
+
+# Node
+client/node_modules/
+client/dist/
+
+# IDE
+.vscode/
+.idea/
